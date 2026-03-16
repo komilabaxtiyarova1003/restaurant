@@ -1,0 +1,10 @@
+@font-face{
+	font-family: 'Roboto';
+	src: url(/fonts/Roboto/Roboto-Regular.ttf);
+	font-weight: 600;
+}
+@font-face{
+	font-family: 'Philosopher';
+	src: url(/fonts/Philosopher/Philosopher-Regular.ttf);
+	font-weight: bold;
+}

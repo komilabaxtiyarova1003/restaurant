@@ -1,0 +1,521 @@
+@import "/css/font.css";
+
+:root {
+	--hover: hsla(31, 90%, 45%, 1);
+	--f-roboto: "Roboto";
+	--f-philosopher: "Philosopher";
+}
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+.container {
+	width: 1140px;
+	padding: 30px;
+	margin: 0 auto;
+}
+
+a {
+	text-decoration: none;
+	color: hsla(33, 91%, 4%, 1);
+}
+ul {
+	list-style: none;
+}
+
+.flex {
+	display: flex;
+}
+body {
+	font-family: var(--f-roboto);
+}
+
+/* __________________________________________________________________nav start________________________________________ */
+nav {
+	/* display: block; */
+	align-items: center;
+	position: sticky;
+	z-index: 1111;
+}
+.logo {
+	padding-right: 40px;
+}
+.nav__lists {
+	text-align: center;
+	align-items: center;
+	column-gap: 40px;
+}
+.nav__list {
+	transition: 0.5s;
+}
+
+.btn {
+	width: 155px;
+	height: 46px;
+	border-radius: 5px;
+	background-color: white;
+	border: 1.5px solid bisque;
+	color: hsla(31, 90%, 45%, 1);
+	transition: 0.5s;
+}
+.nav__list:hover {
+	color: hsla(31, 90%, 45%, 1);
+}
+
+.btn:hover {
+	background-color: var(--hover);
+	color: white;
+}
+
+/* _______________________________header______________________________________________________________________
+.header__content {
+	width: 555px;
+	height: 246px;
+	z-index: 5;
+	/* position:relative; */
+}
+.header__title {
+	font-family: var(--f-philosopher);
+	font-weight: 700;
+	font-size: 49px;
+	line-height: 57px;
+	text-align: left;
+	width: 555px;
+}
+
+.header__text {
+	font-weight: 500;
+	font-size: 16px;
+	line-height: 24px;
+	padding: 50px 0 50px;
+}
+.header__img {
+	/* padding: 0 -300px 0 -550px; */
+	content: '';
+	position: relative;
+	top: -90px;
+	right:80px;
+	/* bottom: 100px; */
+	width: 801px;
+}
+.header__btns{
+	column-gap: 30px;
+	
+}
+/* ___________________________________________main star_______________________________ */
+.little__title {
+	color: var(--hover);
+	font-weight: 500;
+	font-size: 16px;
+	text-transform: uppercase;
+	text-align: center;
+	padding-bottom: 7px;
+}
+.cards__title {
+	font-weight: 700;
+	font-size: 31px;
+	text-transform: uppercase;
+	text-align: center;
+	color: hsla(33, 91%, 4%, 1);
+	font-family: var(--f-philosopher);
+	padding-bottom: 44px;
+}
+.cards {
+	column-gap: 90px;
+}
+.card {
+	width: 300px;
+	height: 228px;
+	text-align: center;
+}
+.card__name {
+	font-weight: 700;
+	font-size: 25px;
+	line-height: 24px;
+	font-family: var(--f-philosopher);
+	padding: 33px 0 15px 0;
+}
+
+.card__text {
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 24px;
+	color: hsla(33, 91%, 4%, 1);
+	padding: 30px 0;
+}
+
+.card__bacground {
+	content: "";
+	position: absolute;
+	z-index: -3;
+}
+.card__img {
+	content: "";
+	position: relative;
+	left: 20px;
+	top: 23px;
+	z-index: 3;
+}
+
+.fon {
+	content: "";
+	position: absolute;
+}
+.section__two__content {
+	content: "";
+	position: relative;
+	justify-content: space-between;
+	column-gap: 97px;
+	align-items: center;
+}
+
+.section__two__text .section__title {
+	color: var(--hover);
+	font-weight: 500;
+	font-size: 16px;
+	text-transform: uppercase;
+	/* text-align: center; */
+	padding-bottom: 7px;
+}
+
+.section__two__text .cards__title {
+	width: 487px;
+	font-weight: 700;
+	font-size: 31px;
+	/* line-height: 40px; */
+	text-transform: uppercase;
+	text-align: left;
+	color: hsla(33, 91%, 4%, 1);
+	font-family: var(--f-philosopher);
+	padding: 0;
+	
+}
+
+.cards__text{
+	text-align: center;
+	padding: 30px 0;
+}
+
+.section__three{
+	padding-top: 115px;
+	padding-bottom: 120px;
+}
+
+.menu__card{
+	border: 1px solid hsla(0, 0%, 0%, 0.1);
+	border-radius: 75px 10px 10px 10px;
+	max-width: 360px;
+	/* column-gap: 30px; */
+	
+}
+.menu__img{
+	border-radius: 76px 10px ;
+	overflow: hidden;
+	width: 100%;
+}
+.menu__card__txt{
+	padding: 0 25px 25px 25px;
+
+}
+.menu__card__name{
+	justify-content: space-between;
+	font-weight: 700;
+	font-size: 25px;
+	line-height: 24px;
+	font-family: var(--f-philosopher);
+	padding: 21px 0 20px 0;
+}
+.menu__text{
+	color: hsla(33, 91%, 4%, 1);
+	/* color: hsla(33, 91%, 4%, 1); */
+}
+.plus{
+	background-color: var(--hover);
+	width: 36px;
+	height: 34px;
+	border-radius: 5px;
+	color: hsla(0, 0%, 100%, 1);
+    padding: 10px 11px;
+}
+.menu__icons{
+	justify-content: space-between;
+	padding: 20px 0 25px 0;
+}
+.stars:nth-of-type(1){
+	color: var(--hover);
+
+}
+.fa-star:nth-of-type(5){
+color: hsla(0, 0%, 93%, 1);
+}
+
+.menu__cards:nth-of-type(2){
+	margin: 30px 0 50px 0;
+}
+.menu__cards{
+	column-gap: 30px;
+}
+
+.section__three button{
+	display: flex;
+   margin: 50px auto;
+   text-align: center;
+   justify-content: center;
+   align-items: center;
+   /* text-align: center; */
+}
+
+
+.section__four{
+	background-color: hsla(30, 71%, 95%, 1);
+	min-height: 518px;
+	width: 100%;
+	position:relative;
+}
+.tel{
+	position:absolute;
+	transform: translate(250%, -90%);
+	
+	
+}
+
+.section__four__text{
+	justify-content: space-between;
+	align-items: center;
+	
+}
+
+
+.section__four__text .section__title {
+	font-family: var(--f-roboto);
+	font-weight: 500;
+	font-size: 16px;
+	line-height: 24px;
+	color: hsla(31, 90%, 45%, 1);
+	text-transform: uppercase;
+	
+	
+}
+
+.section__four__text .cards__title {
+	width: 487px;
+	font-weight: 700;
+	font-size: 31px;
+	/* line-height: 40px; */
+	text-transform: uppercase;
+	text-align: left;
+	color: hsla(33, 91%, 4%, 1);
+	font-family: var(--f-philosopher);
+	padding: 0;
+	
+}
+.section__four .card__text{
+	width: 555px;
+}
+.section__four__btns{
+	column-gap: 30px;
+}
+
+.four__btn{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border: 1px solid rgb(199, 179, 157);
+	background-color: hsla(30, 71%, 95%, 1);
+	color: black;
+	width: 179px;
+	padding: 11px 0;
+	border-radius: 3px;
+    transition: .5s;
+	
+}
+
+.four__btn:hover{
+	border: 1px solid rgb(0, 0, 0);
+	background-color: rgb(0, 0, 0);
+	color: white;
+}
+
+.telefon{
+	position: relative;
+	max-height: 651px;
+}
+.five__title{
+	font-weight: 700;
+	font-size: 31px;
+	text-transform: uppercase;
+	text-align: center;
+	color: hsla(33, 91%, 4%, 1);
+	font-family: var(--f-philosopher);
+	/* padding-bottom: 44px; */
+}
+.section__five{
+	text-align: center;
+	width: 750px;
+	/* flex-direction: column; */
+}
+.section__five div{
+	padding: 23px 0 17px;
+}
+.section__five .txt{
+	padding: 0px 60px 0px;
+	/* width: 506px; */
+	display: flex;
+	flex-direction: column;
+	/* text-align: center; */
+	justify-content: center;
+	align-items: center;
+}
+.txt p{
+	width: 506px;
+}
+.txt h2{
+	font-family: var(--f-roboto);
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+text-transform: uppercase;
+padding-bottom: 6px;
+
+}
+.txt h6{
+	font-family: var(--f-roboto);
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 0%;
+text-transform: uppercase;
+
+}
+/* .txt{
+	position: relative;
+} */
+.left{
+	display: flex;
+	position: absolute;
+	left: 300px;
+	font-size: 20px;
+	flex-direction: column;
+	align-items: center;
+	cursor: pointer;
+    transition: .5s;	
+}
+.right{
+	position: absolute;
+	right: 300px;
+	font-size: 20px;
+	display: flex;
+    flex-direction: column;
+	align-items: flex-start;
+	cursor: pointer;
+	transition: .5s;
+}
+
+.left:hover{
+	color: rgb(117, 117, 117);
+}
+.right:hover{
+	color: rgb(117, 117, 117);
+}
+.section__sixs{
+	background-color: rgba(228, 175, 120, 0.342);
+	padding: 115px 0 117px;
+}
+
+.section__sixs .container{
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	
+}
+.sixs__texts{
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+}
+.six__title{
+font-family: var(--f-roboto);
+font-weight: 500;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 20%;
+text-align: center;
+text-transform: uppercase;
+color: hsla(31, 90%, 45%, 1);
+
+}
+.sixs__title{
+font-family: var(--f-philosopher);
+font-weight: 700;
+font-size: 31.25px;
+line-height: 40.6px;
+max-width:750px;
+width: 100%;
+text-align: center;
+padding: 0px 46px;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 15px 0 46px;
+
+}
+.six__btn{
+position: relative;
+max-width:750px;
+max-height: 75px;
+width: 100%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 46px 0 0 0 ;
+}
+
+#textarea{
+  position: absolute;
+  width: 100%;
+  height:75px;
+  border-radius: 10px 20px 20px 10px;
+  padding: 32px;
+  border: none;
+  outline: none;
+  resize: none;
+  
+}
+.area{
+position: absolute;
+width: 150px;
+height: 75px;
+right: 0;
+border-radius: 10px;
+}
+
+footer{
+	background-color: hsla(0, 0%, 15%, 1);
+	padding: 137px 0 100px 0;
+}
+footer .container{
+	justify-content: space-between;
+}
+
+
+.link{
+	color: rgba(255, 255, 255, 0.377);
+	row-gap: 20px;
+}
+.links{
+	padding-bottom: 20px;
+
+}
+.home{
+font-family: var(--f-philosopher);
+font-weight: 700;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+color: hsla(0, 0%, 100%, 1);}
